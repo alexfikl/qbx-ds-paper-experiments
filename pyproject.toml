@@ -76,15 +76,15 @@ lint.select = [
     "W",   # pycodestyle
 ]
 lint.extend-ignore = [
-    "C90",   # McCabe complexity
-    "missing-whitespace-around-arithmetic-operator",  # missing whitespace around arithmetic operator
-    "multiple-spaces-after-comma",  # multiple spaces after comma
-    "tab-after-comma",  # tab after comma
-    "no-space-after-block-comment",  # comment should have a space
-    "module-import-not-at-top-of-file",  # module level import not at the top of file
-    "invalid-argument-name",  # argument should be lower case
-    "non-lowercase-variable-in-function",  # variable should be lower case
-    "f-string", # use f-strings instead of .format
+    "C90",
+    "missing-whitespace-around-arithmetic-operator",
+    "multiple-spaces-after-comma",
+    "tab-after-comma",
+    "no-space-after-block-comment",
+    "module-import-not-at-top-of-file",
+    "non-lowercase-parameter-name",
+    "non-lowercase-variable-in-function",
+    "str-format",
 ]
 lint.per-file-ignores."*.ipynb" = [ "missing-required-import" ]
 lint.flake8-quotes.docstring-quotes = "double"
